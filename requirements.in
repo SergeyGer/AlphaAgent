@@ -11,7 +11,7 @@
 # them untracked and unauditable.
 
 # --- Web / API tier -------------------------------------------------------
-Django==5.2.18                 # LTS
+Django==5.2.19                 # LTS
 djangorestframework==3.18.3    # REST API
 
 # --- Real-time / ASGI -----------------------------------------------------
