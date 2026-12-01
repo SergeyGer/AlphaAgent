@@ -41,7 +41,7 @@ python-dotenv==1.2.4           # .env loading
 requests==2.34.2               # RSS / HTTP client
 defusedxml==0.7.1              # hardened XML parsing for untrusted RSS feeds
 beautifulsoup4==4.15.0
-lxml==6.1.3
+lxml==6.2.0
 
 # Pinned to a RELEASE CANDIDATE deliberately, and only because it is a security fix.
 #
